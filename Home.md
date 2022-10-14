@@ -3,4 +3,4 @@
 あなたの名前を入力して、診断するボタンを押してください。
 
 ## 診断結果
-[こちら](Results)
+[こちら](Results)https://github.com/arakaki1997/assessment/wiki/Resuls
